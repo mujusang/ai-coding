@@ -15,6 +15,9 @@
   f.addEventListener('load', function(){
     var d = f.contentDocument, w = f.contentWindow;
     if(!d) return;
+    var st = d.createElement('style');
+    st.textContent = '::-webkit-scrollbar{display:none!important;width:0!important}html{scrollbar-width:none!important}';
+    (d.head || d.documentElement).appendChild(st);
     var el = d.getElementById(target);
     if(!el) return;
     w.scrollTo(0, Math.max(0, el.getBoundingClientRect().top + w.scrollY - pad));
