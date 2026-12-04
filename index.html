@@ -110,8 +110,8 @@
     transition:transform .15s ease, box-shadow .2s ease, background .2s ease;
   }
   .btn-primary{
-    background:linear-gradient(180deg,#dfba60,#c09a24);color:#191203;font-weight:700;
-    box-shadow:0 12px 26px -12px rgba(201,162,39,.85);
+    background:linear-gradient(180deg,#d3aa45,#a9821b);color:#120d02;font-weight:700;
+    box-shadow:0 12px 26px -12px rgba(201,162,39,.8);
   }
   .btn-primary:active{transform:translateY(1px)}
   .btn-ghost{
@@ -349,6 +349,10 @@
     .hero{padding:84px 0 96px}
   }
 
+  @media (min-width:760px){
+    .m-br{display:none}
+  }
+
   /* 스크롤 등장 */
   .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
   .reveal.in{opacity:1;transform:none}
@@ -386,7 +390,7 @@
   <section id="why">
     <div class="wrap">
       <p class="kicker">여는 이야기</p>
-      <h2>남의 플랫폼 위에 내 사업을<br>세우고 계시지는 않습니까</h2>
+      <h2>남의 플랫폼 위에 내 사업을<br class="m-br">세우고 계시지는 않습니까</h2>
       <p>요즘 숫자 하나가 심상치 않습니다.</p>
 
       <ol class="timeline">
