@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
 <title>preview 390</title>
-<style>html,body{margin:0;background:#c9c9c9}iframe{border:0;display:block}iframe+iframe{margin-top:12px;outline:2px dashed #f00}</style>
+<style>html,body{margin:0;background:#c9c9c9}iframe{border:0;display:block}</style>
 </head><body>
-<iframe id="a" src="index.html" width="390" height="1900"></iframe>
+<iframe id="a" width="390" height="1900"></iframe>
 <script>
 (function(){
   var q = new URLSearchParams(location.search);
@@ -13,13 +13,13 @@
   var h = parseInt(q.get('h') || '1900', 10);
   f.height = h;
   f.addEventListener('load', function(){
-    var d = f.contentDocument;
+    var d = f.contentDocument, w = f.contentWindow;
+    if(!d) return;
     var el = d.getElementById(target);
     if(!el) return;
-    var doc = f.contentWindow;
-    var top = el.getBoundingClientRect().top + doc.scrollY - pad;
-    doc.scrollTo(0, Math.max(0, top));
+    w.scrollTo(0, Math.max(0, el.getBoundingClientRect().top + w.scrollY - pad));
   });
+  f.src = 'index.html?cb=' + Date.now();
 })();
 </script>
 </body></html>
