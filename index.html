@@ -272,6 +272,46 @@
     margin:22px 0 0;font-family:var(--serif);font-size:15.8px;line-height:1.85;color:#2b3444;
   }
 
+  /* ---------- 4-1. 실전 아키텍처 ---------- */
+  .layers{display:grid;gap:12px;margin:26px 0 0}
+  .layer{
+    padding:20px 18px;border-radius:16px;background:var(--card);
+    border:1px solid var(--line);box-shadow:0 14px 30px -26px rgba(13,23,40,.45);
+  }
+  .layer.core{
+    color:#f2f5fa;background:
+      radial-gradient(120% 120% at 100% 0%, #223655 0%, rgba(34,54,85,0) 55%),
+      linear-gradient(160deg,#152238,#0c1524);
+    border-color:rgba(216,180,92,.22);box-shadow:0 22px 40px -26px rgba(13,23,40,.75);
+  }
+  .layer .lno{
+    display:inline-block;margin-bottom:10px;padding:4px 10px;border-radius:999px;
+    font-size:11.5px;font-weight:700;letter-spacing:.08em;color:#8b6c17;
+    border:1px solid rgba(184,144,44,.4);background:rgba(239,226,194,.25);
+  }
+  .layer.core .lno{color:var(--gold-2);border-color:rgba(216,180,92,.45);background:rgba(216,180,92,.08)}
+  .layer h3{margin:0 0 8px;font-size:16.6px;font-weight:700;line-height:1.5;color:#101827;letter-spacing:-0.02em}
+  .layer.core h3{color:#fff8e8}
+  .layer p{margin:0 0 12px;font-size:14.6px;line-height:1.78;color:#4f5966}
+  .layer.core p{color:#c6d1df}
+  .layer ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+  .layer li{position:relative;padding-left:16px;font-size:14.3px;line-height:1.7;color:#3a4453}
+  .layer.core li{color:#d8e0ea}
+  .layer li::before{content:"";position:absolute;left:2px;top:.66em;width:6px;height:6px;border-radius:50%;background:var(--gold-2)}
+  .layer .when{margin:14px 0 0;font-size:13.2px;line-height:1.72;color:#8b6c17}
+  .layer.core .when{color:var(--gold-2)}
+  .split-note{
+    margin:22px 0 0;padding:18px 18px 8px;border-radius:14px;
+    background:var(--paper-2);border:1px solid var(--line);
+  }
+  .split-note p{margin:0 0 10px;font-size:14.6px;line-height:1.76;color:#3f4957}
+  .split-note b{color:#8b6c17}
+  @media (min-width:760px){
+    .layers{grid-template-columns:1fr 1fr;gap:14px;align-items:stretch}
+    .layer{padding:24px 22px}
+    .layer h3{font-size:17.2px}
+  }
+
   /* ---------- 5. 강사 ---------- */
   .teacher{
     padding:26px 22px;border-radius:18px;background:var(--card);
@@ -449,7 +489,7 @@
     </ul>
     <div class="cta">
       <a class="btn btn-primary" href="https://mujusang.github.io/saju/">말 대신, 앱을 먼저 눌러 보세요</a>
-      <a class="btn btn-ghost" href="#prompts">오늘 써 볼 지시문 세 개</a>
+      <a class="btn btn-ghost" href="#prompts">오늘 써 볼 지시문 네 개</a>
     </div>
     <p class="note">주최 신동선 박사 · 신청과 접속 링크는 크랩독서회 공지로 안내됩니다.</p>
   </div>
@@ -510,6 +550,7 @@
       <ul class="checks">
         <li>첫 화면에서 <b>생년월일만</b> 넣으면 됩니다. 설치도, 회원가입도, 결제도 없습니다.</li>
         <li>오른쪽 위 지구본을 눌러 보십시오. 한국어 · English · 日本語 · 简体中文 · 繁體中文 · Tiếng Việt · Español · Français, <b>여덟 개 국어</b>가 같은 코드 하나에서 나옵니다.</li>
+        <li>그 여덟 개 국어 문구는 계산하는 부분과 <b>다른 파일</b>에 들어 있습니다. 그래서 문구를 고쳐도 명식 계산은 다시 검증하지 않습니다.</li>
         <li>마음에 드시면 <b>폰 홈 화면에 추가</b>해 보십시오. 앱스토어 심사도, 개발자 등록비도 없이 그날로 배포가 끝납니다.</li>
         <li>기록은 제 서버가 아니라 쓰시는 분의 브라우저에만 남습니다. <b>남의 데이터를 갖지 않는 것이 내 데이터를 지키는 첫걸음</b>입니다.</li>
       </ul>
@@ -563,7 +604,7 @@
           <div class="no">3</div>
           <div class="body">
             <h3>서버와 데이터베이스로 내 핵심을 지키는 법</h3>
-            <p>화면은 넘겨도 판단은 넘기지 않습니다. 판단 규칙은 서버에 두고 화면에는 결과만 보내는 구조를, 큰 그림으로 그려 드립니다.</p>
+            <p>화면은 넘겨도 판단은 넘기지 않습니다. 판단 규칙은 서버에 두고 화면에는 결과만 보내는 구조를, 큰 그림으로 그려 드립니다. 여기에 화면·문구 파일을 코어와 따로 떼어 두는 것까지 함께 짚습니다.</p>
             <span class="tag">베껴도 가져갈 수 없는 것</span>
           </div>
         </li>
@@ -589,11 +630,57 @@
     </div>
   </section>
 
+  <section id="layers">
+    <div class="wrap">
+      <p class="kicker">실전 아키텍처</p>
+      <h2>코어와 화면을 나눠 두면,<br class="m-br"> 손질이 가벼워집니다</h2>
+      <p>처음 만든 앱은 잘 돌아갑니다. 문제는 그다음부터입니다. 버튼 하나, 문구 한 줄을 고치는 데도 코어가 멀쩡한지 다시 확인하고, 여덟 개 국어를 다시 훑고, 배포를 다시 돌리게 됩니다. AI에게는 그때마다 프로젝트 전체를 읽히니 토큰이 통째로 나갑니다. 저도 사주 앱을 키우면서 이 비용을 몸으로 치렀습니다.</p>
+      <p>그래서 파일을 처음부터 두 층으로 나눠 두었습니다. 손질이 잦은 층과 드문 층을 갈라 놓는 것이 전부입니다.</p>
+
+      <div class="layers">
+        <div class="layer core">
+          <span class="lno">① 코어 레이어</span>
+          <h3>판단하고 계산하는 층</h3>
+          <p>명식과 용신을 계산하는 엔진, 서버, 데이터베이스가 여기 있습니다.</p>
+          <ul>
+            <li>로직이 바뀔 때만 손댑니다</li>
+            <li>손댈 때는 전체 검증과 여덟 개 국어 확인, 서버 동기화를 한 번에 돌립니다</li>
+            <li>한 달에 몇 번 바뀌지 않는 층입니다</li>
+          </ul>
+          <p class="when">바뀌면 무겁게, 그러나 드물게</p>
+        </div>
+        <div class="layer">
+          <span class="lno">② 화면·문구 레이어</span>
+          <h3>눈에 보이고 읽히는 층</h3>
+          <p>화면 배치, 배경, 버튼, 여덟 개 국어 문구가 여기 있습니다.</p>
+          <ul>
+            <li>코어는 그대로 두고 해당 파일만 고칩니다</li>
+            <li>고친 파일만 확인하고, 그것만 배포합니다</li>
+            <li>날마다 바뀌는 층입니다</li>
+          </ul>
+          <p class="when">바뀌면 가볍게, 그러나 자주</p>
+        </div>
+      </div>
+
+      <div class="split-note">
+        <p><b>나누기 전</b> — 문구 한 줄에도 코어 검증 · 여덟 개 국어 확인 · 배포를 통째로 돌립니다.</p>
+        <p><b>나눈 뒤</b> — 그 문구 파일 하나만 고치고, 그 파일만 확인하고, 그것만 배포합니다.</p>
+      </div>
+
+      <blockquote>
+        <p>제 사주 앱에서는 문구 하나를 고치는 데 드는 확인·번역·배포 일이, 통째로 돌릴 때와 견줘 대략 <b>다섯의 하나</b>로 줄었습니다. 숫자는 앱마다 다르지만, 손질이 잦을수록 차이는 더 벌어집니다.</p>
+      </blockquote>
+
+      <p>가장 싼 시점은 처음입니다. 첫 지시문에 &ldquo;계산하는 부분과 화면·문구 부분을 파일부터 나눠 달라&rdquo;는 한 줄을 넣어 두면, 나중에 버튼 하나 고치는 일이 그 파일 하나 고치는 일이 됩니다.</p>
+      <p>이미 만들어 두셨다면, AI에게 지금 파일을 두 층으로 나눠 목록으로 만들게 하십시오. 그리고 첫 손질부터 나눠서 해 보시면, 같은 일에 드는 품이 확 줄어드는 것을 바로 느끼실 겁니다.</p>
+    </div>
+  </section>
+
   <section id="prompts">
     <div class="wrap">
       <p class="kicker">미리 드리는 것</p>
-      <h2>특강에 오시기 전에<br>오늘 바로 써 보실 지시문 세 개</h2>
-      <p class="prompt-intro">복사해서 그대로 AI에게 붙여 넣으시면 됩니다. 대괄호 안만 내 일로 바꾸시면 됩니다. 특강에서는 이 세 개를 뼈대로, 더 길고 정확한 지시문을 함께 만들어 봅니다.</p>
+      <h2>특강에 오시기 전에<br>오늘 바로 써 보실 지시문 네 개</h2>
+      <p class="prompt-intro">복사해서 그대로 AI에게 붙여 넣으시면 됩니다. 대괄호 안만 내 일로 바꾸시면 됩니다. 특강에서는 이 네 개를 뼈대로, 더 길고 정확한 지시문을 함께 만들어 봅니다.</p>
 
       <div class="prompt">
         <div class="head">
@@ -637,7 +724,21 @@ HTML 파일 하나로, 설치 없이 브라우저에서 바로 열리게 해 줘
 중간에 내가 모를 만한 말은 그 자리에서 한 줄로 풀어 줘.</pre>
       </div>
 
-      <p class="after-prompts">이 세 개만으로도 오늘 저녁에 첫 화면 하나는 손에 남습니다. 도구는 이미 다 있습니다. 없는 것은 나를 설명하는 문장입니다.</p>
+      <div class="prompt">
+        <div class="head">
+          <span class="t"><i>④</i> 코어는 그대로, 화면만 고치기</span>
+          <button class="copy" type="button" data-copy="p4">복사</button>
+        </div>
+        <pre id="p4">지금 프로젝트를 고치기 전에, 먼저 두 층으로 나눠서 목록을 만들어 줘.
+1) 코어 층 — 계산 규칙, 서버, 데이터베이스처럼 로직이 들어간 파일
+2) 화면·문구 층 — 화면 배치, 배경, 버튼, 언어별 문구 파일
+목록에는 파일 이름과 그 파일이 어느 층인지, 그리고 코어를 건드렸을 때 다시 확인해야 하는 것(계산 결과, 언어 전부, 배포)을 함께 적어 줘.
+그다음 내가 요청한 것은 [바꾸고 싶은 화면이나 문구]야.
+이번에는 화면·문구 층의 파일만 고치고, 코어 층은 절대 건드리지 마.
+바꾼 파일과 손대지 않은 파일을 나눠서, 무엇을 확인했고 무엇을 확인하지 않았는지 표로 보고해 줘.</pre>
+      </div>
+
+      <p class="after-prompts">이 네 개만으로도 오늘 저녁에 첫 화면 하나는 손에 남습니다. 네 번째는 앱을 만든 뒤에 가장 자주 쓰시게 될 지시문입니다. 도구는 이미 다 있습니다. 없는 것은 나를 설명하는 문장입니다.</p>
     </div>
   </section>
 
