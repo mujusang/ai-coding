@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>아이디어가 돈이 되는 AI 코딩 — 무자본 창업 길라잡이 | 12월 9일 수요일 밤 10시</title>
+<meta name="description" content="크랩독서회 12월 북클럽 특강. 12월 9일(수) 22:00 온라인 줌. 코딩을 모르는 스물다섯 해 한의사가 말로 시켜 앱을 만들고, 지키고, 파는 순서를 두 시간에 풀어 드립니다. 강사 박종익.">
+<meta name="author" content="박종익">
+<meta name="theme-color" content="#0d1728">
+<link rel="canonical" href="https://mujusang.github.io/ai-coding/">
+
+<!-- 카카오톡·문자 링크 미리보기 -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="크랩독서회 특강 안내">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="아이디어가 돈이 되는 AI 코딩 — 무자본 창업 길라잡이">
+<meta property="og:description" content="12월 9일(수) 22:00 · 온라인 줌 · 박종익. 남의 플랫폼은 언제든 문을 닫습니다. 코딩을 몰라도 말로 시켜 내 앱과 내 고객 데이터를 직접 갖는 두 시간.">
+<meta property="og:url" content="https://mujusang.github.io/ai-coding/">
+<meta property="og:image" content="https://mujusang.github.io/ai-coding/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="아이디어가 돈이 되는 AI 코딩 — 무자본 창업 길라잡이, 12월 9일 수요일 밤 10시 온라인 줌, 박종익">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="아이디어가 돈이 되는 AI 코딩 — 무자본 창업 길라잡이">
+<meta name="twitter:description" content="12월 9일(수) 22:00 · 온라인 줌 · 박종익. 코딩을 몰라도 말로 시켜 내 앱을 갖는 두 시간.">
+<meta name="twitter:image" content="https://mujusang.github.io/ai-coding/og.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1728'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23c9a227'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#0d1728;
+    --ink-2:#16243a;
+    --paper:#faf7f0;
+    --paper-2:#f2ece0;
+    --card:#ffffff;
+    --gold:#b8902c;
+    --gold-2:#d8b45c;
+    --gold-pale:#efe2c2;
+    --text:#1d2532;
+    --muted:#5f6a79;
+    --line:#e5dccb;
+    --serif:"Gowun Batang","Nanum Myeongjo","Apple SD Gothic Neo",serif;
+    --sans:"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    --wrap:720px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--text);
+    font-family:var(--sans);font-weight:400;font-size:16.5px;line-height:1.88;
+    letter-spacing:-0.01em;-webkit-font-smoothing:antialiased;
+    word-break:keep-all;overflow-wrap:break-word;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit}
+  .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 22px}
+
+  /* ---------- 히어로 ---------- */
+  .hero{
+    position:relative;color:#f7f4ec;background:
+      radial-gradient(120% 90% at 85% -10%, #21334f 0%, rgba(33,51,79,0) 60%),
+      linear-gradient(172deg,#122036 0%,#0b1424 55%,#0a1220 100%);
+    padding:calc(34px + env(safe-area-inset-top)) 0 46px;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+    background:linear-gradient(90deg,transparent,rgba(216,180,92,.55),transparent);
+  }
+  .hero-rule{display:flex;align-items:center;gap:12px;margin-bottom:34px}
+  .hero-rule .dot{width:7px;height:7px;border-radius:50%;background:var(--gold-2);flex:none}
+  .eyebrow{
+    margin:0;font-size:12.5px;font-weight:500;letter-spacing:.16em;
+    color:var(--gold-2);text-transform:none;
+  }
+  h1{
+    margin:0;font-family:var(--serif);font-weight:700;
+    font-size:clamp(2.05rem,8.7vw,3.6rem);line-height:1.28;letter-spacing:-0.025em;
+  }
+  h1 em{font-style:normal;display:inline-block;color:var(--gold-2);letter-spacing:-0.01em}
+  .hero .sub{
+    margin:14px 0 0;font-family:var(--serif);font-weight:400;
+    font-size:clamp(1.15rem,4.6vw,1.55rem);color:#e8e2d4;letter-spacing:0;
+  }
+  .hero .lede{
+    margin:26px 0 0;font-size:clamp(1rem,3.9vw,1.18rem);line-height:1.82;
+    color:#c9d2e0;font-weight:300;
+  }
+  .hero .lede b{color:#f2ead8;font-weight:500}
+  .meta{
+    list-style:none;margin:30px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 10px;
+  }
+  .meta li{
+    font-size:13px;letter-spacing:.01em;color:#dfe5ef;
+    border:1px solid rgba(216,180,92,.34);border-radius:999px;
+    padding:7px 13px;background:rgba(255,255,255,.035);white-space:nowrap;
+  }
+  .meta li b{color:var(--gold-2);font-weight:500}
+  .cta{margin:30px 0 0;display:flex;flex-direction:column;gap:11px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:9px;
+    min-height:56px;padding:0 22px;border-radius:14px;
+    font-size:16px;font-weight:500;text-decoration:none;line-height:1.3;
+    transition:transform .15s ease, box-shadow .2s ease, background .2s ease;
+  }
+  .btn-primary{
+    background:linear-gradient(180deg,#e2bf6c,#c9a227);color:#231a06;font-weight:700;
+    box-shadow:0 12px 26px -12px rgba(201,162,39,.85);
+  }
+  .btn-primary:active{transform:translateY(1px)}
+  .btn-ghost{
+    background:rgba(255,255,255,.04);color:#e9e3d6;border:1px solid rgba(255,255,255,.22);
+  }
+  .hero .note{margin:16px 0 0;font-size:12.5px;line-height:1.7;color:#93a0b4}
+
+  /* ---------- 본문 공통 ---------- */
+  section{padding:64px 0}
+  section + section{border-top:1px solid var(--line)}
+  .kicker{
+    margin:0 0 14px;font-size:12px;font-weight:700;letter-spacing:.18em;
+    color:var(--gold);display:flex;align-items:center;gap:8px;
+  }
+  .kicker::before{content:"";width:18px;height:1px;background:var(--gold);flex:none}
+  h2{
+    margin:0 0 22px;font-family:var(--serif);font-weight:700;
+    font-size:clamp(1.42rem,5.6vw,2.05rem);line-height:1.48;letter-spacing:-0.025em;
+    color:#121a28;
+  }
+  p{margin:0 0 18px}
+  .muted{color:var(--muted)}
+  strong,b{font-weight:700;color:#101826}
+  .hl{
+    background:linear-gradient(transparent 62%,var(--gold-pale) 62%);
+    padding:0 2px;
+  }
+
+  /* ---------- 1. 여는 이야기 ---------- */
+  .timeline{list-style:none;margin:26px 0 30px;padding:0;position:relative}
+  .timeline::before{
+    content:"";position:absolute;left:7px;top:10px;bottom:10px;width:1px;
+    background:linear-gradient(180deg,var(--gold-2),var(--line));
+  }
+  .timeline li{position:relative;padding:0 0 20px 30px}
+  .timeline li:last-child{padding-bottom:0}
+  .timeline li::before{
+    content:"";position:absolute;left:2px;top:9px;width:11px;height:11px;border-radius:50%;
+    background:var(--paper);border:1.5px solid var(--gold);
+  }
+  .timeline li:last-child::before{background:var(--gold);border-color:var(--gold)}
+  .timeline .when{
+    display:block;font-size:12.5px;font-weight:700;letter-spacing:.06em;
+    color:var(--gold);margin-bottom:2px;
+  }
+  .timeline p{margin:0;font-size:15.6px;line-height:1.75;color:#2a3241}
+  .timeline p b{color:#0f1826}
+
+  blockquote{
+    margin:30px 0;padding:22px 20px 22px 22px;border-left:2px solid var(--gold);
+    background:linear-gradient(90deg,rgba(239,226,194,.45),rgba(239,226,194,0));
+    font-family:var(--serif);font-size:16.5px;line-height:1.85;color:#26303f;
+  }
+  blockquote p{margin:0}
+  blockquote b{color:#0d1728}
+
+  /* ---------- 2. 증거(앱) ---------- */
+  .app-card{
+    display:block;text-decoration:none;margin:26px 0 24px;padding:24px 22px;
+    border-radius:20px;color:#f6f2e8;background:
+      radial-gradient(120% 120% at 100% 0%, #223655 0%, rgba(34,54,85,0) 55%),
+      linear-gradient(160deg,#152238,#0c1524);
+    box-shadow:0 22px 40px -26px rgba(13,23,40,.75);
+    border:1px solid rgba(216,180,92,.22);
+    position:relative;overflow:hidden;
+  }
+  .app-card .top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .badge{
+    font-size:11.5px;font-weight:500;letter-spacing:.1em;color:#1d1604;
+    background:linear-gradient(180deg,#e5c375,#c9a227);
+    padding:5px 10px;border-radius:6px;
+  }
+  .app-card .arrow{font-size:19px;color:var(--gold-2);line-height:1}
+  .app-card .name{
+    margin:16px 0 2px;font-family:var(--serif);font-size:1.28rem;line-height:1.4;color:#fff8e8;
+  }
+  .app-card .url{
+    margin:0;font-size:12.5px;letter-spacing:.02em;color:#a8b6cb;
+    font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  }
+  .app-card .desc{margin:14px 0 0;font-size:14.6px;line-height:1.75;color:#cbd5e3;font-weight:300}
+  .app-card .go{
+    margin:18px 0 0;font-size:13.5px;color:var(--gold-2);display:flex;align-items:center;gap:6px;
+  }
+
+  .checks{list-style:none;margin:0 0 26px;padding:0}
+  .checks li{
+    position:relative;padding-left:26px;margin-bottom:12px;font-size:15.5px;line-height:1.75;color:#2b3341;
+  }
+  .checks li::before{
+    content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;border-radius:50%;
+    background:var(--gold-2);
+  }
+  .checks li b{color:#0f1826}
+  .closing{
+    margin:10px 0 0;font-family:var(--serif);font-size:16.5px;line-height:1.85;color:#1a2331;
+  }
+
+  /* ---------- 3. 다섯 장 ---------- */
+  .flow{
+    display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;
+    margin:0 0 30px;padding:14px 16px;border-radius:12px;
+    background:var(--paper-2);border:1px solid var(--line);
+    font-size:12.8px;color:#4d5766;letter-spacing:.01em;
+  }
+  .flow span{white-space:nowrap}
+  .flow .sep{color:var(--gold);font-size:11px}
+  .chapters{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .chapter{
+    display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;
+    padding:20px 18px;border-radius:16px;background:var(--card);
+    border:1px solid var(--line);box-shadow:0 14px 30px -26px rgba(13,23,40,.45);
+  }
+  .chapter .no{
+    font-family:var(--serif);font-size:1.28rem;font-weight:700;color:var(--gold);
+    line-height:1.2;padding-top:1px;letter-spacing:-0.02em;
+  }
+  .chapter.prologue{background:linear-gradient(180deg,#fffdf7,#fbf6ea);border-color:#e7d9b8}
+  .chapter .body h3{
+    margin:0 0 6px;font-size:16.4px;font-weight:700;line-height:1.5;color:#101827;letter-spacing:-0.02em;
+  }
+  .chapter .body p{margin:0;font-size:14.6px;line-height:1.78;color:#4f5966}
+  .chapter .body .tag{
+    display:inline-block;margin-top:9px;font-size:11.5px;letter-spacing:.06em;color:#8a6f21;
+  }
+
+  /* ---------- 4. 지시문 ---------- */
+  .prompt-intro{font-size:15.4px;color:#3c4654}
+  .prompt{
+    margin:0 0 16px;border-radius:16px;overflow:hidden;background:#0f1a2c;
+    box-shadow:0 18px 34px -28px rgba(13,23,40,.8);border:1px solid #1c2b42;
+  }
+  .prompt .head{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:12px 14px 12px 16px;border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .prompt .head .t{
+    font-size:13px;font-weight:500;color:#e6d9b6;letter-spacing:.02em;
+    display:flex;align-items:center;gap:8px;
+  }
+  .prompt .head .t i{
+    font-style:normal;font-family:var(--serif);font-weight:700;color:var(--gold-2);
+  }
+  .copy{
+    appearance:none;border:1px solid rgba(216,180,92,.45);background:rgba(216,180,92,.1);
+    color:#e9cf8e;font-family:var(--sans);font-size:12.5px;font-weight:500;
+    border-radius:8px;padding:8px 12px;min-height:36px;cursor:pointer;flex:none;
+    transition:background .15s ease,color .15s ease;
+  }
+  .copy:active{background:rgba(216,180,92,.28)}
+  .copy.done{background:#c9a227;color:#1b1405;border-color:#c9a227}
+  .prompt pre{
+    margin:0;padding:16px 16px 18px;white-space:pre-wrap;overflow-wrap:anywhere;
+    font-family:ui-monospace,"SF Mono",Menlo,Consolas,"Noto Sans KR",monospace;
+    font-size:12.9px;line-height:1.85;color:#d8e0ec;tab-size:2;
+  }
+  .after-prompts{
+    margin:22px 0 0;font-family:var(--serif);font-size:15.8px;line-height:1.85;color:#2b3444;
+  }
+
+  /* ---------- 5. 강사 ---------- */
+  .teacher{
+    padding:26px 22px;border-radius:18px;background:var(--card);
+    border:1px solid var(--line);box-shadow:0 16px 34px -30px rgba(13,23,40,.5);
+  }
+  .teacher .name{
+    margin:0;font-family:var(--serif);font-size:1.42rem;font-weight:700;color:#0f1826;
+    display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+  }
+  .teacher .name span{font-family:var(--sans);font-size:12.5px;font-weight:400;color:var(--gold);letter-spacing:.04em}
+  .teacher .who{margin:10px 0 20px;font-size:15px;line-height:1.8;color:#414b5a}
+  .facts{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  .facts li{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:start}
+  .facts dt,.facts .k{
+    font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--gold);
+    padding-top:4px;white-space:nowrap;
+  }
+  .facts .v{font-size:14.8px;line-height:1.78;color:#2c3543}
+  .quote{
+    margin:24px 0 0;padding:18px 18px 18px 20px;border-left:2px solid var(--gold);
+    background:linear-gradient(90deg,rgba(239,226,194,.4),rgba(239,226,194,0));
+    font-family:var(--serif);font-size:15.6px;line-height:1.85;color:#26303f;
+  }
+
+  /* ---------- 6. 신청 ---------- */
+  .apply{
+    background:
+      radial-gradient(110% 100% at 15% 0%, #1b2b45 0%, rgba(27,43,69,0) 60%),
+      linear-gradient(170deg,#122036,#0b1424);
+    color:#f4f0e6;border-top:1px solid rgba(216,180,92,.22);
+  }
+  .apply .kicker{color:var(--gold-2)}
+  .apply h2{color:#fbf7ee}
+  .apply p{color:#c3cddc;font-size:15.4px}
+  .apply .strong{font-family:var(--serif);font-size:17px;color:#f6efdf;line-height:1.85}
+  .apply dl{
+    margin:26px 0 0;display:grid;gap:16px;
+    border-top:1px solid rgba(255,255,255,.12);padding-top:22px;
+  }
+  .apply dt{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--gold-2);margin-bottom:5px}
+  .apply dd{margin:0;font-size:14.8px;line-height:1.8;color:#cfd8e5}
+  .apply .btn{margin-top:28px}
+  footer{
+    background:#080f1a;color:#7c8899;padding:30px 0 calc(34px + env(safe-area-inset-bottom));
+    font-size:12.4px;line-height:1.85;
+  }
+  footer .wrap{display:grid;gap:6px}
+  footer b{color:#b5bfcd;font-weight:500}
+
+  /* ---------- 반응형 ---------- */
+  @media (min-width:760px){
+    body{font-size:17px}
+    .hero{padding:66px 0 76px}
+    .hero-rule{margin-bottom:44px}
+    .meta{gap:10px}
+    .meta li{font-size:13.5px;padding:8px 16px}
+    .cta{flex-direction:row;flex-wrap:wrap;gap:12px;margin-top:36px}
+    .btn{min-width:240px;flex:0 0 auto;padding:0 28px}
+    section{padding:88px 0}
+    h2{margin-bottom:26px}
+    .wrap{padding:0 32px}
+    .chapters{gap:14px}
+    .chapter{grid-template-columns:58px 1fr;padding:24px 24px;gap:18px}
+    .chapter .no{font-size:1.5rem}
+    .chapter .body h3{font-size:17.4px}
+    .chapter .body p{font-size:15.2px}
+    .prompt pre{font-size:13.4px;padding:20px 22px 22px}
+    .teacher{padding:32px 30px}
+    footer{padding:36px 0 44px}
+  }
+  @media (min-width:1024px){
+    .hero{padding:84px 0 96px}
+  }
+
+  /* 스크롤 등장 */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+  }
+  :target{scroll-margin-top:20px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-rule"><span class="dot"></span><p class="eyebrow">크랩독서회 12월 북클럽 특강</p></div>
+    <h1>아이디어가 돈이 되는<br><em>AI 코딩</em></h1>
+    <p class="sub">무자본 창업 길라잡이</p>
+    <p class="lede">코딩을 모르는 사람이 말로 시켜서,<br>내 앱과 내 고객 데이터를 직접 갖는 법</p>
+    <ul class="meta">
+      <li><b>12월 9일</b> 수요일</li>
+      <li>밤 <b>10시 ~ 12시</b></li>
+      <li>온라인 줌</li>
+      <li>강사 박종익</li>
+    </ul>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://mujusang.github.io/saju/">말 대신, 앱을 먼저 눌러 보세요</a>
+      <a class="btn btn-ghost" href="#prompts">오늘 써 볼 지시문 세 개</a>
+    </div>
+    <p class="note">신청과 접속 링크는 크랩독서회 공지로 안내됩니다.</p>
+  </div>
+</header>
+
+<main>
+
+  <section id="why">
+    <div class="wrap">
+      <p class="kicker">여는 이야기</p>
+      <h2>남의 플랫폼 위에<br>내 사업을 세우고 계시지는 않습니까</h2>
+      <p>요즘 숫자 하나가 심상치 않습니다.</p>
+
+      <ol class="timeline">
+        <li>
+          <span class="when">10월</span>
+          <p>AI 비서 '피클'의 월 이용자 <b>3만 4천 명</b></p>
+        </li>
+        <li>
+          <span class="when">11월</span>
+          <p><b>57만 명.</b> 한 달 만에 16배가 넘게 뛰며 국내 AI 앱 4위</p>
+        </li>
+        <li>
+          <span class="when">12월 2일 밤</span>
+          <p>네이버가 피클의 로그인 연동을 제한</p>
+        </li>
+        <li>
+          <span class="when">그다음</span>
+          <p>쿠팡·통신사·무신사까지 잇달아 방어막을 세움</p>
+        </li>
+      </ol>
+
+      <p>거대한 플랫폼들이 일제히 문을 걸어 잠갔다는 것은, 뒤집어 보면 그만큼 이 흐름이 거스를 수 없는 대세가 되었다는 뜻입니다. 저도 그날 아침, 네이버 블로그 대표 이미지를 바꾸려다 인증까지 마치고도 "이 환경에서는 로그인할 수 없어요"라는 화면을 직접 마주했습니다.</p>
+
+      <blockquote>
+        <p>남의 플랫폼은 언제든 문을 닫을 수 있습니다. 오늘 잘 되던 채널이 내일 아침에 막혀도, <b>내 앱과 내 서버와 내 고객 데이터</b>가 제 손에 있으면 사업은 멈추지 않습니다.</p>
+      </blockquote>
+
+      <p>이제는 코딩을 몰라도 됩니다. 대신 AI 에이전트에게 <b>내 일을 말로 설명할 줄 아는 사람</b>이 이깁니다. 남의 집에 세 들어 사는 것과 내 집을 짓는 것의 차이가, 앞으로 3년 안에 사업의 생사를 가릅니다.</p>
+    </div>
+  </section>
+
+  <section id="proof">
+    <div class="wrap">
+      <p class="kicker">증거</p>
+      <h2>말로 시켰더니<br>진짜 앱이 나왔습니다</h2>
+      <p>저는 코딩 문법을 한 줄도 배우지 않았습니다. 스물다섯 해 동안 환자분의 말을 듣고 어디가 어떻게 걸리는지 가늠해 온 일과 크게 다르지 않았습니다. 다른 것이 있다면 이번에는 제 판단을 곧바로 사람들이 만질 수 있는 물건으로 바꿔 줄 손이 옆에 있었다는 것뿐입니다.</p>
+      <p>그렇게 나온 것이 아래 앱입니다. 제가 오래 붙들고 있던 판단 기준을, 처음으로 남이 만질 수 있는 물건으로 옮긴 사례입니다.</p>
+
+      <a class="app-card" href="https://mujusang.github.io/saju/" target="_blank" rel="noopener">
+        <div class="top"><span class="badge">직접 체험</span><span class="arrow">↗</span></div>
+        <p class="name">K-사주 · 나를 위한 명리 비서</p>
+        <p class="url">mujusang.github.io/saju</p>
+        <p class="desc">생년월일만 넣으면 사주 명식과 오늘의 운세, 생활 처방이 카드로 나옵니다.</p>
+        <p class="go">눌러서 열어 보기 →</p>
+      </a>
+
+      <ul class="checks">
+        <li>첫 화면에서 <b>생년월일만</b> 넣으면 됩니다. 설치도, 회원가입도, 결제도 없습니다.</li>
+        <li>오른쪽 위 지구본을 눌러 보십시오. 한국어 · English · 日本語 · 简体中文 · 繁體中文 · Tiếng Việt · Español · Français, <b>여덟 개 국어</b>가 같은 코드 하나에서 나옵니다.</li>
+        <li>마음에 드시면 <b>폰 홈 화면에 추가</b>해 보십시오. 앱스토어 심사도, 개발자 등록비도 없이 그날로 배포가 끝납니다.</li>
+        <li>기록은 제 서버가 아니라 쓰시는 분의 브라우저에만 남습니다. <b>남의 데이터를 갖지 않는 것이 내 데이터를 지키는 첫걸음</b>입니다.</li>
+      </ul>
+
+      <p class="closing">이 앱은 자랑이 아니라 증거입니다. "문법을 모르는 사람도 여기까지 온다"는 것을, 말이 아니라 누르는 것으로 보여 드리려고 열어 두었습니다.</p>
+    </div>
+  </section>
+
+  <section id="chapters">
+    <div class="wrap">
+      <p class="kicker">두 시간</p>
+      <h2>여는 말에서 시작해<br>다섯 장을 지납니다</h2>
+      <p class="muted">만들기, 차별화, 지키기, 돈 벌기. 이 네 물음에는 순서가 있습니다. 만든 것이 없으면 지킬 것도 없고, 지키지 못하면 값으로 이어지지 않습니다.</p>
+
+      <div class="flow">
+        <span>여는 말</span><span class="sep">·</span>
+        <span>다섯 장</span><span class="sep">·</span>
+        <span>직접 눌러 보는 시연</span><span class="sep">·</span>
+        <span>질문과 답</span>
+      </div>
+
+      <ol class="chapters">
+        <li class="chapter prologue">
+          <div class="no">序</div>
+          <div class="body">
+            <h3>여는 말 — 지금이 왜 혁명의 초입인가</h3>
+            <p>네이버가 AI 비서의 로그인을 막은 밤부터 시작합니다. 플랫폼이 문을 닫을 때 내 사업이 멈추지 않으려면 무엇을 내 손에 쥐고 있어야 하는지, 그 한 가지를 먼저 정하고 들어갑니다.</p>
+            <span class="tag">여는 10분 · 왜 지금인가</span>
+          </div>
+        </li>
+
+        <li class="chapter">
+          <div class="no">1</div>
+          <div class="body">
+            <h3>아이디어가 화면이 되는 흐름</h3>
+            <p>머릿속 불편 하나를 첫 화면 질문 하나로 좁히고, 결과 카드와 저장 버튼까지 세 덩어리로 만드는 순서를 함께 밟아 봅니다. 코딩은 한 줄도 쓰지 않습니다.</p>
+            <span class="tag">무엇을 만들지 정하는 법</span>
+          </div>
+        </li>
+
+        <li class="chapter">
+          <div class="no">2</div>
+          <div class="body">
+            <h3>내 폰과 내 PC에 바로 배포하는 법</h3>
+            <p>주소 하나를 얻어 카톡으로 보내는 데까지, 그 자리에서 따라 하실 수 있게 안내합니다. 앱스토어 심사도, 개발자 등록비도 필요 없습니다.</p>
+            <span class="tag">오늘 저녁에 주소 하나 갖기</span>
+          </div>
+        </li>
+
+        <li class="chapter">
+          <div class="no">3</div>
+          <div class="body">
+            <h3>서버와 데이터베이스로 내 핵심을 지키는 법</h3>
+            <p>화면은 넘겨도 판단은 넘기지 않습니다. 판단 규칙은 서버에 두고 화면에는 결과만 보내는 구조를, 큰 그림으로 그려 드립니다.</p>
+            <span class="tag">베껴도 가져갈 수 없는 것</span>
+          </div>
+        </li>
+
+        <li class="chapter">
+          <div class="no">4</div>
+          <div class="body">
+            <h3>결제와 두 스토어로 이어 붙이는 큰 그림</h3>
+            <p>사업자 등록부터 결제 대행사 연결, 앱스토어와 플레이스토어 등록에서 실제로 막히는 지점이 무엇인지 미리 짚어 드립니다.</p>
+            <span class="tag">무료 앱이 값이 되는 길</span>
+          </div>
+        </li>
+
+        <li class="chapter">
+          <div class="no">5</div>
+          <div class="body">
+            <h3>비개발자 1인 무자본 창업의 실전 루트</h3>
+            <p>돈을 얼마 들이지 않고, 무엇부터 팔고, 무엇을 남에게 맡기는지. 스물다섯 해 장사를 이어 온 사람의 순서로 말씀드립니다.</p>
+            <span class="tag">첫 고객까지의 순서</span>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="prompts">
+    <div class="wrap">
+      <p class="kicker">미리 드리는 것</p>
+      <h2>특강에 오시기 전에<br>오늘 바로 써 보실 지시문 세 개</h2>
+      <p class="prompt-intro">복사해서 그대로 AI에게 붙여 넣으시면 됩니다. 대괄호 안만 내 일로 바꾸시면 됩니다. 특강에서는 이 세 개를 뼈대로, 더 길고 정확한 지시문을 함께 만들어 봅니다.</p>
+
+      <div class="prompt">
+        <div class="head">
+          <span class="t"><i>①</i> 내 우물의 물맛부터 찾기</span>
+          <button class="copy" type="button" data-copy="p1">복사</button>
+        </div>
+        <pre id="p1">너는 내 하루를 관찰하는 기록자야.
+내 일은 [한 줄로]이고, 하루에 되풀이하는 일은 [되풀이하는 일]이야.
+내가 말하는 장면을 듣고, 아래 세 줄을 채운 표를 만들어 줘.
+1) 지금은 (이렇게 되어 있어서)
+2) (어떤 사람이) (어디서) 막힌다
+3) 그래서 (이것)을 (이렇게) 바꾸고 싶다
+표는 다섯 줄을 넘기지 말고, 가장 자주 되풀이되는 장면부터 놓아 줘.
+내가 말하지 않은 것은 추측해서 채우지 말고 빈칸으로 남겨 줘.</pre>
+      </div>
+
+      <div class="prompt">
+        <div class="head">
+          <span class="t"><i>②</i> 다섯 층으로 첫 화면 하나 시키기</span>
+          <button class="copy" type="button" data-copy="p2">복사</button>
+        </div>
+        <pre id="p2">아래는 다섯 층을 채운 지시문이야. 이 조건 그대로 웹앱 첫 화면 하나를 만들어 줘.
+HTML 파일 하나로, 설치 없이 브라우저에서 바로 열리게 해 줘.
+무엇: [예: 생년월일을 넣으면 그 사람의 오행 분포를 카드 한 장으로 보여 준다]
+왜: [예: 달력 화면을 수십 번 눌러야 해서, 중간에 그만두게 된다]
+어떻게: [예: 연·월·일 세 칸만 받고, 결과는 카드 하나, 저장은 버튼 하나]
+하지 말 것: [예: 로그인·회원가입·결제 화면은 절대 넣지 마. 내가 넣지 않은 기능도 넣지 마]
+검증: 먼저 실패하는 경우(빈칸, 잘못된 날짜, 없는 날짜)를 목록으로 만들고,
+각 경우에 화면이 어떻게 반응하는지 표로 보고해 줘. 확인하지 않은 것은 확인했다고 말하지 마.</pre>
+      </div>
+
+      <div class="prompt">
+        <div class="head">
+          <span class="t"><i>③</i> 내 폰에서 열고, 세상에 내놓기</span>
+          <button class="copy" type="button" data-copy="p3">복사</button>
+        </div>
+        <pre id="p3">방금 만든 index.html을 내 폰에서 열고, 주소 하나로 다른 사람에게도 보여 주고 싶어.
+코딩을 전혀 모르는 사람 기준으로, GitHub에 올려 GitHub Pages로 공개하는 순서를 한 단계씩 알려 줘.
+단계마다 (1) 무엇을 누르는지 (2) 무엇이 보이면 성공인지 (3) 잘못됐을 때 되돌리는 법을 함께 적어 줘.
+마지막에는 공개 주소가 https://[내아이디].github.io/[저장소이름]/ 모양으로 나오는지 확인하는 법도 알려 줘.
+중간에 내가 모를 만한 말은 그 자리에서 한 줄로 풀어 줘.</pre>
+      </div>
+
+      <p class="after-prompts">이 세 개만으로도 오늘 저녁에 첫 화면 하나는 손에 남습니다. 도구는 이미 다 있습니다. 없는 것은 나를 설명하는 문장입니다.</p>
+    </div>
+  </section>
+
+  <section id="teacher">
+    <div class="wrap">
+      <p class="kicker">강사</p>
+      <h2>코딩은 배운 적이 없습니다</h2>
+
+      <div class="teacher">
+        <p class="name">박종익 <span>한의사 · 전자책 저자 · 비개발자 앱 빌더</span></p>
+        <p class="who">부산에서 스물다섯 해째 한의원을 열고 있는 한의사입니다. 진료실에서 환자분의 말을 듣고 어디가 어떻게 걸리는지 가늠해 온 일을, 요즘은 AI에게 말로 시켜 화면으로 옮기고 있습니다.</p>
+        <ul class="facts">
+          <li>
+            <span class="k">만든 것</span>
+            <span class="v">세 고전의 판정 규칙을 옮겨 담은 K-사주 앱(웹, 여덟 개 국어), 매일 쓰는 업무 비서와 기록 화면</span>
+          </li>
+          <li>
+            <span class="k">쓴 책</span>
+            <span class="v">『아이디어가 돈이 되는 AI 코딩 — 무자본 창업 길라잡이』(2026년 12월), 『AI 에이전트로 마케팅 최적화』, 『한 장 공부법』</span>
+          </li>
+          <li>
+            <span class="k">요즘</span>
+            <span class="v">AI에게 말로 시키는 일을 진료와 마케팅과 강의에 붙여 나가는 중입니다.</span>
+          </li>
+        </ul>
+        <blockquote class="quote">지휘자는 악기를 연주하지 않습니다. 무엇을 연주할지 정하고, 소리가 맞는지 듣고, 틀린 곳을 다시 시킵니다. AI 시대에 우리가 할 일도 그것입니다.</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="apply" class="apply">
+    <div class="wrap">
+      <p class="kicker">신청</p>
+      <h2>12월 9일 수요일 밤 열 시,<br>줌에서 뵙겠습니다</h2>
+      <p class="strong">특강은 두 시간입니다. 신청과 접속 링크는 크랩독서회 공지로 안내됩니다.</p>
+      <p>이 페이지는 신청하시는 분들께 미리 드리는 안내문입니다. 마음에 드는 지시문이 있으면 편하게 가져가셔도 좋습니다.</p>
+      <dl>
+        <div>
+          <dt>일시</dt>
+          <dd>2026년 12월 9일 (수) 22:00 ~ 24:00 · 온라인 줌</dd>
+        </div>
+        <div>
+          <dt>가져오실 것</dt>
+          <dd>노트북이나 아이패드, 그리고 AI 도구 하나(챗GPT·클로드·제미나이 중 편하신 것). 그 자리에서 직접 만들어 보십니다.</dd>
+        </div>
+        <div>
+          <dt>미리 해 두시면</dt>
+          <dd>아래 앱을 한 번 눌러 보시고, 위의 지시문 하나를 내 일에 맞춰 붙여 넣어 보시면 훨씬 빨리 들어오십니다.</dd>
+        </div>
+      </dl>
+      <a class="btn btn-primary" href="https://mujusang.github.io/saju/">K-사주 앱 직접 열어 보기</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>아이디어가 돈이 되는 AI 코딩 — 무자본 창업 길라잡이</b></div>
+    <div>2026년 12월 9일 수요일 22:00 · 온라인 줌 · 강사 박종익 · 크랩독서회 12월 북클럽 특강</div>
+    <div>© 2026 박종익. 이 페이지는 특강 안내를 위해 만들었습니다.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 복사 버튼
+  var buttons = document.querySelectorAll('.copy');
+  Array.prototype.forEach.call(buttons, function(btn){
+    btn.addEventListener('click', function(){
+      var el = document.getElementById(btn.getAttribute('data-copy'));
+      if(!el) return;
+      var text = el.innerText;
+      var done = function(){
+        btn.textContent = '복사됨';
+        btn.classList.add('done');
+        setTimeout(function(){ btn.textContent = '복사'; btn.classList.remove('done'); }, 1800);
+      };
+      var fallback = function(){
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly','');
+        ta.style.position = 'fixed';
+        ta.style.top = '0';
+        ta.style.left = '0';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch(e) { ok = false; }
+        document.body.removeChild(ta);
+        if(ok){ done(); } else {
+          btn.textContent = '길게 눌러 복사';
+          setTimeout(function(){ btn.textContent = '복사'; }, 2200);
+        }
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+
+  // 부드러운 등장
+  var targets = document.querySelectorAll('section .wrap > *, .chapter, .prompt');
+  if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    return;
+  }
+  Array.prototype.forEach.call(targets, function(t){ t.classList.add('reveal'); });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, {rootMargin:'0px 0px -8% 0px', threshold:0.05});
+  Array.prototype.forEach.call(targets, function(t){ io.observe(t); });
+  // 관찰이 늦게 붙는 경우를 대비해 첫 화면은 바로 보이게
+  setTimeout(function(){
+    Array.prototype.forEach.call(document.querySelectorAll('.reveal:not(.in)'), function(t){
+      var r = t.getBoundingClientRect();
+      if(r.top < window.innerHeight) t.classList.add('in');
+    });
+  }, 400);
+})();
+</script>
+</body>
+</html>
