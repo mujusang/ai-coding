@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>모바일 미리보기 (390px)</title>
+<style>
+  html,body{margin:0;background:#ded9d0}
+  body{display:flex;justify-content:center;padding:24px 0}
+  iframe{width:390px;border:0;display:block;background:#faf7f0;height:900px}
+</style>
+</head>
+<body>
+<iframe id="f" src="./" title="모바일 미리보기"></iframe>
+<script>
+  var f = document.getElementById('f');
+  f.addEventListener('load', function(){
+    try {
+      var h = f.contentDocument.documentElement.scrollHeight;
+      f.style.height = Math.max(h, 900) + 'px';
+      document.title = '모바일 미리보기 · ' + h + 'px';
+    } catch (e) {}
+  });
+</script>
+</body>
+</html>
