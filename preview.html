@@ -12,9 +12,10 @@
 </style>
 </head>
 <body>
-<iframe id="f" src="./" title="모바일 미리보기"></iframe>
+<iframe id="f" title="모바일 미리보기"></iframe>
 <script>
   var f = document.getElementById('f');
+  f.src = './?_=' + Date.now();   // 항상 최신 배포본을 불러온다
   f.addEventListener('load', function(){
     try {
       var doc = f.contentDocument;
