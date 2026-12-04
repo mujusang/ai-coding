@@ -6,9 +6,9 @@
 <meta name="robots" content="noindex, nofollow">
 <title>모바일 미리보기 (390px)</title>
 <style>
-  html,body{margin:0;background:#ded9d0}
-  body{display:flex;justify-content:center;padding:24px 0}
-  iframe{width:390px;border:0;display:block;background:#faf7f0;height:900px}
+  html,body{margin:0;padding:0;background:#faf7f0}
+  body{overflow-x:hidden}
+  iframe{width:390px;height:1200px;border:0;display:block;margin:0}
 </style>
 </head>
 <body>
@@ -18,7 +18,7 @@
   f.addEventListener('load', function(){
     try {
       var h = f.contentDocument.documentElement.scrollHeight;
-      f.style.height = Math.max(h, 900) + 'px';
+      f.style.height = h + 'px';
       document.title = '모바일 미리보기 · ' + h + 'px';
     } catch (e) {}
   });
