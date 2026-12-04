@@ -17,9 +17,17 @@
   var f = document.getElementById('f');
   f.addEventListener('load', function(){
     try {
-      var h = f.contentDocument.documentElement.scrollHeight;
-      f.style.height = h + 'px';
-      document.title = '모바일 미리보기 · ' + h + 'px';
+      var doc = f.contentDocument;
+      // 스크린샷용: 등장 애니메이션을 미리 모두 켜 둔다
+      Array.prototype.forEach.call(doc.querySelectorAll('.reveal'), function(el){ el.classList.add('in'); });
+      var setH = function(){
+        var h = doc.documentElement.scrollHeight;
+        f.style.height = h + 'px';
+        document.title = '모바일 미리보기 · ' + h + 'px';
+      };
+      setH();
+      if (doc.fonts && doc.fonts.ready) { doc.fonts.ready.then(setH); }
+      setTimeout(setH, 1200);
     } catch (e) {}
   });
 </script>
