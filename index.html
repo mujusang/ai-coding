@@ -347,6 +347,12 @@
   }
   @media (min-width:1024px){
     .hero{padding:84px 0 96px}
+    .hero::before{
+      content:"";position:absolute;right:-140px;top:50%;transform:translateY(-50%);
+      width:560px;height:560px;border-radius:50%;
+      border:1px solid rgba(216,180,92,.16);
+    }
+    .hero .wrap{position:relative;z-index:1}
   }
 
   @media (min-width:760px){
@@ -390,7 +396,7 @@
   <section id="why">
     <div class="wrap">
       <p class="kicker">여는 이야기</p>
-      <h2>남의 플랫폼 위에 내 사업을<br class="m-br">세우고 계시지는 않습니까</h2>
+      <h2>남의 플랫폼 위에 내 사업을 <br class="m-br">세우고 계시지는 않습니까</h2>
       <p>요즘 숫자 하나가 심상치 않습니다.</p>
 
       <ol class="timeline">
